@@ -1,0 +1,3 @@
+Usuario_admin_django = faurrego
+Correo_admmin_django = faurregob@gmail
+Contraseña: admin/1234
